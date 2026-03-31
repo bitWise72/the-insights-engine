@@ -1,0 +1,12 @@
+# General
+.DS_Store
+.env
+
+# Node / Frontend
+node_modules/
+.next/
+
+# Python / Backend
+__pycache__/
+*.pyc
+venv/
